@@ -1,0 +1,27 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    @apply scroll-smooth antialiased;
+  }
+
+  body {
+    @apply min-h-screen bg-cream font-sans text-lavender-800;
+    background-image:
+      radial-gradient(ellipse 80% 50% at 50% -20%, rgba(221, 210, 238, 0.45), transparent),
+      radial-gradient(ellipse 60% 40% at 100% 100%, rgba(252, 233, 196, 0.35), transparent),
+      radial-gradient(ellipse 50% 30% at 0% 80%, rgba(239, 233, 247, 0.6), transparent);
+  }
+
+  #root {
+    @apply min-h-screen;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}
